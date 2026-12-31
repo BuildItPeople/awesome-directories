@@ -47,6 +47,8 @@ If you're launching a SaaS, AI tool, indie product, or dev tool, **directory sub
 - **[Launch Vault](https://www.launchvault.dev)** · DR 30 · nofollow · free
 - **[NextGen Tools](https://www.nxgntools.com)** · DR 25 · conditional dofollow · free + paid tier
 
+- **[Hecton](https://hecton.pro)** · paid — Monthly product index where founders choose how many months their product stays listed, with built-in SEO, AEO and GEO foundations.
+
 ## Startup Directories
 
 *Long-running startup directories that index thousands of companies. Good for evergreen discovery and SEO backlinks.*
